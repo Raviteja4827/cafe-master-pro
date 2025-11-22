@@ -1,0 +1,172 @@
+/* ================= COFFEE SHOP THEME ☕ ================= */
+
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Background Image */
+body {
+  background-image: url("./assets/home1.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #f5d6a9;
+}
+
+/* ======== GLASS BOXES ======== */
+.container,
+.dashboard-box,
+.home-box {
+  width: 90%;
+  max-width: 550px;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 18px;
+  background: rgba(35, 20, 10, 0.65);
+  border: 1px solid rgba(255, 215, 128, 0.45);
+  box-shadow: 0 0 14px rgba(255, 215, 128, 0.35);
+  backdrop-filter: blur(10px);
+  text-align: center;
+}
+
+/* ======== TITLES ======== */
+.header,
+.dashboard-title,
+.home-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #ffd699;
+  text-shadow: 0 0 8px rgba(255, 215, 128, 0.6);
+  margin-bottom: 20px;
+}
+
+/* Gold Gradient Text Option */
+.gold-text {
+  background: linear-gradient(to right, #b6864a, #ffd699);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ======== INPUTS ======== */
+.inputbox {
+  width: 90%;
+  padding: 10px;
+  border-radius: 12px;
+  border: 2px solid #a17950;
+  background: rgba(255, 238, 204, 0.9);
+  color: #4d341b;
+  font-size: 15px;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+.inputbox:hover,
+.inputbox:focus {
+  border-color: #ffdd9c;
+  box-shadow: 0 0 6px #ffdd9c;
+}
+
+/* ======== BUTTONS ======== */
+.submit,
+.btn-home,
+.card-btn {
+  width: 250px;
+  padding: 10px;
+  border-radius: 13px;
+  border: 2px solid #ffdd9c;
+  cursor: pointer;
+  background: rgba(90, 55, 25, 0.85);
+  color: #fff4e0;
+  font-weight: bold;
+  transition: 0.3s;
+  letter-spacing: 0.5px;
+}
+
+.submit:hover,
+.btn-home:hover,
+.card-btn:hover {
+  transform: scale(1.07);
+  background: rgba(125, 80, 40, 0.9);
+  box-shadow: 0 0 12px #ffdd9c;
+}
+
+/* ======== HOME PAGE FIX ======== */
+.home-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: center;
+}
+
+.btn-home {
+  width: 280px;
+  font-size: 18px;
+}
+
+/* ======== WAITER CARDS ======== */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  padding: 15px;
+}
+
+.waiter-card {
+  background: rgba(50, 30, 15, 0.7);
+  border: 1px solid rgba(255, 215, 128, 0.4);
+  border-radius: 12px;
+  padding: 15px;
+  transition: 0.3s;
+  box-shadow: 0 0 8px rgba(255, 215, 128, 0.2);
+  color: #ffd699;
+}
+
+.waiter-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(255, 215, 128, 0.4);
+}
+
+/* Special Approve/Reject Buttons */
+.approve-btn {
+  background: rgba(50, 120, 50, 0.9);
+  border: 1px solid #a4ff8f;
+}
+
+.reject-btn {
+  background: rgba(150, 40, 40, 0.9);
+  border: 1px solid #ff6b6b;
+}
+
+/* ======== TABLE (Bill Page) ======== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(40, 25, 10, 0.8);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th,
+td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(255, 215, 128, 0.3);
+}
+
+th {
+  background: rgba(80, 45, 20, 0.9);
+  color: #ffdd9c;
+  font-weight: bold;
+}
+
+/* ================= END COFFEE THEME ☕ ================= */
